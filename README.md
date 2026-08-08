@@ -1,4 +1,4 @@
-# Diggus Maximus Reborn
+# Diggus Maximus next
 
 A fork of [Diggus Maximus](https://github.com/kyrptonaught/DiggusMaximus) with Minecraft **26.2** support — Fabric only.
 
